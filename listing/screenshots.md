@@ -11,13 +11,13 @@ Upload the images in this folder (no added text or logos, per Salla rule 4.9). P
 ## 01-yaqeen-trust-bar-1600x1200.jpg
 - AR title: شريط الضمانات
 - EN title: Assurance strip
-- AR desc: كل طلب يوصلك بضمانات واضحة من أول ضغطة لين يوصل بابك — يعمل على الكمبيوتر والجوال وكل نصوصه وصوره قابلة للتعديل.
+- AR desc: مثال: اكتب هنا وعود متجرك لعملائك — يعمل على الكمبيوتر والجوال وكل نصوصه وصوره قابلة للتعديل.
 - EN desc: Assurance strip: shipping, returns, payment, support… with real SVG icons, tap-to-read details, and a mobile layout of the merchant's choice.
 
 ## 02-yaqeen-guarantee-1600x1200.jpg
 - AR title: ختم الضمان
 - EN title: Guarantee seal
-- AR desc: إذا ما عجبك المنتج نرجّع لك فلوسك كاملة، بدون أسئلة معقدة — يعمل على الكمبيوتر والجوال وكل نصوصه وصوره قابلة للتعديل.
+- AR desc: مثال: اكتب هنا وعد الضمان الخاص بمتجرك ومدته — يعمل على الكمبيوتر والجوال وكل نصوصه وصوره قابلة للتعديل.
 - EN desc: Guarantee seal: a rotating text ring around the guarantee days, the merchant's promises with icons, and the return steps in three clear moves.
 
 ## 03-yaqeen-faq-1600x1200.jpg
@@ -29,7 +29,7 @@ Upload the images in this folder (no added text or logos, per Salla rule 4.9). P
 ## 04-yaqeen-logos-1600x1200.jpg
 - AR title: شعارات الشركاء
 - EN title: Partners / «as seen in»
-- AR desc: نعمل مع جهات موثوقة عشان يوصلك طلبك بأفضل جودة — يعمل على الكمبيوتر والجوال وكل نصوصه وصوره قابلة للتعديل.
+- AR desc: مثال: أضف شعارات شركائك الحقيقيين من الإعدادات — يعمل على الكمبيوتر والجوال وكل نصوصه وصوره قابلة للتعديل.
 - EN desc: Partners / «as seen in»: elegant logo cards, a calm marquee or a simple grid; muted at rest and in full colour on hover.
 
 ## 05-yaqeen-rating-1600x1200.jpg
