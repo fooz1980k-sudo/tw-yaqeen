@@ -508,7 +508,7 @@
                 },
                 {
                     "id": "s_accent",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -518,7 +518,7 @@
                 },
                 {
                     "id": "s_accent2",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -528,7 +528,7 @@
                 },
                 {
                     "id": "s_bg",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -538,7 +538,7 @@
                 },
                 {
                     "id": "s_text",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -548,7 +548,7 @@
                 },
                 {
                     "id": "s_card",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -558,7 +558,7 @@
                 },
                 {
                     "id": "s_bg_image",
-                    "icon": "sicon-image-landscape",
+                    "icon": "sicon-image",
                     "type": "string",
                     "format": "image",
                     "label": "🖼️ صورة خلفية للقسم (اختياري)",
@@ -998,7 +998,7 @@
         },
         {
             "title": "يقين · ختم الضمان",
-            "icon": "sicon-award",
+            "icon": "sicon-award-ribbon",
             "name": "yaqeen-guarantee",
             "fields": [
                 {
@@ -1499,7 +1499,7 @@
                 },
                 {
                     "id": "s_accent",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -1509,7 +1509,7 @@
                 },
                 {
                     "id": "s_accent2",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -1519,7 +1519,7 @@
                 },
                 {
                     "id": "s_bg",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -1529,7 +1529,7 @@
                 },
                 {
                     "id": "s_text",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -1539,7 +1539,7 @@
                 },
                 {
                     "id": "s_card",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -1549,7 +1549,7 @@
                 },
                 {
                     "id": "s_bg_image",
-                    "icon": "sicon-image-landscape",
+                    "icon": "sicon-image",
                     "type": "string",
                     "format": "image",
                     "label": "🖼️ صورة خلفية للقسم (اختياري)",
@@ -1989,7 +1989,7 @@
         },
         {
             "title": "يقين · أسئلة شائعة ذكية",
-            "icon": "sicon-help-circle",
+            "icon": "sicon-help",
             "name": "yaqeen-faq",
             "fields": [
                 {
@@ -2344,7 +2344,7 @@
                 },
                 {
                     "id": "s_accent",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -2354,7 +2354,7 @@
                 },
                 {
                     "id": "s_accent2",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -2364,7 +2364,7 @@
                 },
                 {
                     "id": "s_bg",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -2374,7 +2374,7 @@
                 },
                 {
                     "id": "s_text",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -2384,7 +2384,7 @@
                 },
                 {
                     "id": "s_card",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -2394,7 +2394,7 @@
                 },
                 {
                     "id": "s_bg_image",
-                    "icon": "sicon-image-landscape",
+                    "icon": "sicon-image",
                     "type": "string",
                     "format": "image",
                     "label": "🖼️ صورة خلفية للقسم (اختياري)",
@@ -2896,7 +2896,7 @@
                     "fields": [
                         {
                             "id": "image",
-                            "icon": "sicon-image-landscape",
+                            "icon": "sicon-image",
                             "type": "string",
                             "format": "image",
                             "label": "الشعار (PNG شفاف أو SVG)",
@@ -3135,7 +3135,7 @@
                 },
                 {
                     "id": "s_accent",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -3145,7 +3145,7 @@
                 },
                 {
                     "id": "s_accent2",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -3155,7 +3155,7 @@
                 },
                 {
                     "id": "s_bg",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -3165,7 +3165,7 @@
                 },
                 {
                     "id": "s_text",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -3175,7 +3175,7 @@
                 },
                 {
                     "id": "s_card",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -3185,7 +3185,7 @@
                 },
                 {
                     "id": "s_bg_image",
-                    "icon": "sicon-image-landscape",
+                    "icon": "sicon-image",
                     "type": "string",
                     "format": "image",
                     "label": "🖼️ صورة خلفية للقسم (اختياري)",
@@ -3935,7 +3935,7 @@
                 },
                 {
                     "id": "s_accent",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -3945,7 +3945,7 @@
                 },
                 {
                     "id": "s_accent2",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -3955,7 +3955,7 @@
                 },
                 {
                     "id": "s_bg",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -3965,7 +3965,7 @@
                 },
                 {
                     "id": "s_text",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -3975,7 +3975,7 @@
                 },
                 {
                     "id": "s_card",
-                    "icon": "sicon-color-palette",
+                    "icon": "sicon-art-palette",
                     "type": "string",
                     "format": "color",
                     "inputType": "color",
@@ -3985,7 +3985,7 @@
                 },
                 {
                     "id": "s_bg_image",
-                    "icon": "sicon-image-landscape",
+                    "icon": "sicon-image",
                     "type": "string",
                     "format": "image",
                     "label": "🖼️ صورة خلفية للقسم (اختياري)",
